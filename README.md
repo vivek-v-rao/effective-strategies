@@ -1,5 +1,7 @@
 # Effective Number of Trading Strategies
 
+The write-up and code of this project were written by ChatGPT using Extra High thinking on 2026-12-14 and have not been verified by me.
+
 Python functions for estimating the effective number of independent strategies in a collection of correlated backtests, comparing alternative definitions of effective sample size for multiple testing, and assessing the statistical significance of the best-performing strategy.
 
 The main motivation is David Zwetzich's October 2026 paper, [*An axiomatic characterization of the effective number of tests under Gaussian dependence*](https://ssrn.com/abstract=7730618). The implementation also includes several extensions relevant to quantitative finance.
